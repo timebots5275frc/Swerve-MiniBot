@@ -46,17 +46,17 @@ public final class Constants
       public static final int PIGEON_2_ID = 9;
 
       public static final SwerveCanIDs SwerveCanIDs = new SwerveCanIDs(
-        2, // LEFT_FRONT_DRIVE_MOTOR_ID 
-        1, // LEFT_FRONT_STEER_MOTOR_ID 
-        3, // RIGHT_FRONT_DRIVE_MOTOR_ID 
-        4, // RIGHT_FRONT_STEER_MOTOR_ID 
-        5, // LEFT_REAR_DRIVE_MOTOR_ID 
-        6, // LEFT_REAR_STEER_MOTOR_ID 
-        8, // RIGHT_REAR_DRIVE_MOTOR_ID 
-        7, // RIGHT_REAR_STEER_MOTOR_ID 
+        1, // LEFT_FRONT_DRIVE_MOTOR_ID 
+        2, // LEFT_FRONT_STEER_MOTOR_ID 
+        6, // RIGHT_FRONT_DRIVE_MOTOR_ID 
+        5, // RIGHT_FRONT_STEER_MOTOR_ID 
+        4, // LEFT_REAR_DRIVE_MOTOR_ID 
+        3, // LEFT_REAR_STEER_MOTOR_ID 
+        7, // RIGHT_REAR_DRIVE_MOTOR_ID 
+        8, // RIGHT_REAR_STEER_MOTOR_ID 
         10, // LEFT_FRONT_STEER_ENCODER_ID 
-        11, // RIGHT_FRONT_STEER_ENCODER_ID 
-        12, // LEFT_REAR_STEER_ENCODER_ID 
+        12, // RIGHT_FRONT_STEER_ENCODER_ID 
+        11, // LEFT_REAR_STEER_ENCODER_ID 
         13); // RIGHT_REAR_STEER_ENCODER_ID 
 
         //21.5 in width from center of wheel to center of wheel
